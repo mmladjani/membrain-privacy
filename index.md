@@ -58,4 +58,4 @@ If Membrain ever needs to use something new, this policy is updated before that 
 
 ## Contact
 
-For privacy questions, write to the developer email shown on Membrain's Google Play page.
+For privacy questions, write to the developer at mmiljus24@gmail.com.
