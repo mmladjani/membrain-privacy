@@ -4,7 +4,7 @@ title: Membrain privacy policy
 
 # Membrain privacy policy
 
-Effective 4 December 2026.
+Effective 5 December 2026.
 
 Membrain is an Android app that puts a short challenge, the Gate, in front of the apps you choose. This policy explains what Membrain uses on your phone and why. In short: Membrain has no account, no ads, no analytics and no internet access. What it keeps stays on your phone.
 
@@ -26,7 +26,7 @@ Membrain uses the Android Accessibility service only to protect the apps you cho
 
 - It detects which app is in front, so the Gate appears over the apps you chose. When you leave them, it notes only that you left, not which app you opened.
 - It checks which windows are open: their IDs, types, focus and which app each window belongs to. This tells a real Home press from reopening an app and keeps the Gate over a split screen.
-- It presses Home for you, only when you choose to leave an app or walk away.
+- It presses Home for you, only when you choose to leave an app or walk away, or when you lock the phone while the Gate is open.
 
 Membrain never reads text, images, passwords or anything else on the screen, never reads what you type, and never types or taps for you.
 
